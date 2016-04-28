@@ -22,3 +22,9 @@ h2. 其他文档
 
 * "如何把名字竞技场嵌入自己的应用":./第三方调用
 * "如何使用自定义的语言包":./自定义语言
+
+h2. 相关链接
+
+* "作者的微博":http://www.weibo.com/rinick
+* "百度贴吧":http://tieba.baidu.com/%E5%90%8D%E5%AD%97%E7%AB%9E%E6%8A%80%E5%9C%BA
+* "老版本 MD5大作战":http://www.goozo.net/index.php?title=MD5%E5%A4%A7%E4%BD%9C%E6%88%98 (需要Flashplayer)
