@@ -1,8 +1,3 @@
----
-layout: default
-title:  "名字竞技场"
----
-
 名字竞技场是一款基于文本的对战游戏。
 
 游戏地址：[http://namerena.github.io](http://namerena.github.io)
